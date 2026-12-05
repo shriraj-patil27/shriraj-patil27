@@ -40,14 +40,6 @@ I'm a BCA student passionate about programming, technology, and software develop
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shriraj-patil27&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shriraj-patil27&layout=compact&theme=tokyonight)
-
-
 ### 📫 Connect With Me
 - GitHub: https://github.com/shriraj-patil27
 

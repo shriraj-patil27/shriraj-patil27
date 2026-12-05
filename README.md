@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there 👋, I'm Shriraj Patil
 
-<!--
-**shriraj-patil27/shriraj-patil27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 BCA Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a BCA student passionate about programming, technology, and software development. I enjoy learning new technologies and building practical projects to improve my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 Currently pursuing BCA
+- 💻 Interested in Software Development
+- 🌱 Learning Python and Web Development
+- 🎯 Building my programming skills through practical projects
+- 🤝 Open to learning and collaborating on projects
+
+### 🛠️ Skills & Technologies
+- Python
+- C Programming
+- HTML & CSS
+- Git & GitHub
+
+### 📫 Connect With Me
+- GitHub: https://github.com/shriraj-patil27
+
+---
+
+⭐ Thanks for visiting my profile!

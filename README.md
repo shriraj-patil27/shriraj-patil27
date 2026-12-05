@@ -12,10 +12,22 @@ I'm a BCA student passionate about programming, technology, and software develop
 - 🤝 Open to learning and collaborating on projects
 
 ### 🛠️ Skills & Technologies
+**Programming Languages**
 - Python
 - C Programming
-- HTML & CSS
-- Git & GitHub
+- Java
+
+**Web Technologies**
+- HTML
+- CSS
+
+**Tools**
+- MS Excel
+
+**Professional Skills**
+- Communication
+- Problem Solving
+- Team Collaboration
 
 ### 📫 Connect With Me
 - GitHub: https://github.com/shriraj-patil27
